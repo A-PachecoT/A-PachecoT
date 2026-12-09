@@ -186,7 +186,7 @@ I build software with AI agents in Lima, Peru 🇵🇪. I run [Cofoundy](https:/
 
 {chr(10).join(items)}
 
-Yes, that's me at #1 on [committers.top for Peru](https://committers.top/peru_private). Mostly the agents' fault. If you follow anyone here, follow my teammates too: the agents answer to them.
+If you follow anyone here, follow my teammates too: the agents answer to them.
 
 [andre@cofoundy.dev](mailto:andre@cofoundy.dev) · [LinkedIn](https://www.linkedin.com/in/andrepachecot/) · [cofoundy.dev](https://cofoundy.dev)
 

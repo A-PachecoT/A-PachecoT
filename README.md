@@ -17,7 +17,7 @@ I build software with AI agents in Lima, Peru 🇵🇪. I run [Cofoundy](https:/
 - [**mailglow**](https://github.com/cofoundy/mailglow) — vibe-code HTML emails that survive Gmail, Outlook and Apple Mail · 73d&nbsp;ago
 - [**aurora**](https://github.com/A-PachecoT/aurora) — a CBT thought record that never leaves your device · 103d&nbsp;ago
 
-Yes, that's me at #1 on [committers.top for Peru](https://committers.top/peru_private). Mostly the agents' fault. If you follow anyone here, follow my teammates too: the agents answer to them.
+If you follow anyone here, follow my teammates too: the agents answer to them.
 
 [andre@cofoundy.dev](mailto:andre@cofoundy.dev) · [LinkedIn](https://www.linkedin.com/in/andrepachecot/) · [cofoundy.dev](https://cofoundy.dev)
 
